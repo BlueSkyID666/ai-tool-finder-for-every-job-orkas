@@ -4,6 +4,8 @@ Find the right AI tool for your work — without wasting hours trying random too
 
 New AI tools appear every day. The hard part is not finding a tool; it is knowing **which tool fits your job, your budget, and your skill level**. This repository organizes well-known AI tools by **profession and task**, in clear, simple English for people everywhere.
 
+**New here? Read the [User Manual](USER_MANUAL.md)** — a step-by-step guide to finding and choosing the right tool.
+
 ## Who this helps
 
 - Graphic designers and social media content creators
