@@ -15,6 +15,9 @@ Clothing concepts, patterns, virtual try-on, and fashion illustrations.
 | [Canva](https://www.canva.com) | Lookbooks, social posts and simple designs | Marketing fashion | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Collection ideas, names and product descriptions | Planning a collection | Free plan; paid plans available | Easy |
 
+| [Browzwear](https://browzwear.com) | 3D fashion design and virtual sampling | Clothing brands reducing physical samples | Paid — check website | Medium |
+| [FASHN](https://fashn.ai) | AI virtual try-on for clothing photos | Fashion stores showing clothes on models | Paid — check website | Easy |
+
 ## How to choose
 
 1. Generate many concepts, then refine the best few.

@@ -14,6 +14,9 @@ Legal research, document review, drafting, and practice management.
 | [ChatGPT](https://chatgpt.com) | Draft, summarise and brainstorm legal text | First drafts and summaries | Free plan; paid plans available | Easy |
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources | Quick background research | Free plan; paid plans available | Easy |
 
+| [vLex](https://vlex.com) | Legal research platform with case law and AI search | Research across jurisdictions | Paid — check website | Medium |
+| [LawGeex](https://www.lawgeex.com) | AI contract review and approval workflows | Reviewing routine contracts | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

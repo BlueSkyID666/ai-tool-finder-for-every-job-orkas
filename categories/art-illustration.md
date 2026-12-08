@@ -13,6 +13,8 @@ Drawing, painting and creating illustrations, with and without AI.
 | [Leonardo AI](https://leonardo.ai) | Generate illustrations and concept art | Fast concept images | Free plan; paid plans available | Medium |
 | [Midjourney](https://www.midjourney.com) | High-quality artistic AI images | Visual inspiration and concepts | Paid — check website | Medium |
 | [Adobe Firefly](https://firefly.adobe.com) | Generate and edit images with prompts | Commercial illustration support | Free credits; paid plans available | Easy |
+| [Autodesk SketchBook](https://www.sketchbook.com) | Natural drawing and sketching app | Sketching on tablet and desktop | Free plan; paid plans available | Easy |
+| [Rebelle](https://www.escapemotions.com/products/rebelle) | Realistic watercolor and oil painting simulation | Traditional-style digital painting | Paid — check website | Medium |
 
 ## How to choose
 

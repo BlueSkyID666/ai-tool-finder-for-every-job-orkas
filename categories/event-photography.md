@@ -14,6 +14,9 @@ Shooting, culling, editing and delivering event photos.
 | [Topaz Photo AI](https://www.topazlabs.com/topaz-photo-ai) | Sharpen, denoise and upscale photos | Fixing difficult shots | Paid — check website | Easy |
 | [remove.bg](https://www.remove.bg) | Remove backgrounds automatically | Cutouts and composites | Free preview; paid plans available | Easy |
 
+| [ShootProof](https://www.shootproof.com) | Client galleries, contracts and invoicing for photographers | Delivering event photos to clients | Free plan; paid plans available | Easy |
+| [Pic-Time](https://www.pic-time.com) | Online photo galleries and print sales | Selling event and wedding photos | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

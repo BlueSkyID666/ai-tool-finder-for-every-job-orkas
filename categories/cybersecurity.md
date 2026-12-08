@@ -13,6 +13,8 @@ Threat detection, cloud security, and security analysis tools.
 | [VirusTotal](https://www.virustotal.com) | Scan files and URLs with many engines | Checking suspicious files | Free / paid — check website | Easy |
 | [Microsoft Security Copilot](https://www.microsoft.com/en-us/security/business/ai-machine-learning/microsoft-security-copilot) | AI assistant for security teams | Incident investigation | Paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Explain threats and draft security policies | Learning and documentation | Free plan; paid plans available | Easy |
+| [Palo Alto Networks](https://www.paloaltonetworks.com) | Firewalls and cloud security platform | Organisations protecting networks | Paid — check website | Hard |
+| [1Password](https://1password.com) | Password manager for people and teams | Strong unique passwords everywhere | Paid — check website | Easy |
 
 ## How to choose
 

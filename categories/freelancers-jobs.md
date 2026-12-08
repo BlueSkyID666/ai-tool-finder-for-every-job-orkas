@@ -17,6 +17,9 @@ CVs, job search, proposals, portfolios, and client work.
 | [Contra](https://contra.com) | Portfolio and freelance work platform for independents | Creative freelancers and portfolios | Free plan; paid plans available | Easy |
 | [Toggl Track](https://toggl.com/track) | Track time spent on client projects | Billing clients by the hour | Free plan; paid plans available | Easy |
 
+| [Wellfound](https://wellfound.com) | Startup job listings and profiles | Remote startup jobs | Free | Easy |
+| [Remote OK](https://remoteok.com) | Remote job board across many roles | Finding remote work worldwide | Free | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

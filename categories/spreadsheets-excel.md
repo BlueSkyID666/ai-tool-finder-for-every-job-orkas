@@ -14,6 +14,9 @@ Formulas, data cleaning, analysis, and reports in Excel and Google Sheets.
 | [Airtable](https://airtable.com) | Database-spreadsheet for projects and records | Organising business data | Free plan; paid plans available | Medium |
 | [Coefficient](https://coefficient.io) | Connect live business data into Sheets/Excel | Automatic reports | Free plan; paid plans available | Medium |
 
+| [LibreOffice Calc](https://www.libreoffice.org) | Free open-source spreadsheet app | Offline spreadsheet work | Free | Easy |
+| [Smartsheet](https://www.smartsheet.com) | Spreadsheet-style work management | Team project tracking | Paid — check website | Medium |
+
 ## How to choose
 
 1. Describe your formula problem in plain words to AI.

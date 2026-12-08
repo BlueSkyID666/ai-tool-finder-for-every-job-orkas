@@ -14,6 +14,9 @@ Raise donations, manage donors, find grants, and report impact.
 | [GrantWatch](https://www.grantwatch.com) | Search grants by category and location | Finding grant opportunities | Paid — check website | Easy |
 | [GoFundMe](https://www.gofundme.com) | Crowdfunding for causes and emergencies | Community fundraising | Fees may apply — check website | Easy |
 
+| [Classy](https://www.classy.org) | Online fundraising campaigns and donor management | Nonprofits running campaigns | Paid — check website | Medium |
+| [Zeffy](https://www.zeffy.com) | Free fundraising platform for nonprofits | Small charities avoiding platform fees | Free — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

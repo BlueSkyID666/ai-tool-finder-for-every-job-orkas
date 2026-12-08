@@ -13,6 +13,8 @@ Design, modelling, rendering, and feasibility tools for architecture.
 | [TestFit](https://www.testfit.io) | Generative site and building feasibility | Development feasibility studies | Paid — check website | Medium |
 | [Veras](https://www.evolvelab.io) | AI rendering from 3D models | Fast design visualisation | Paid — check website | Easy |
 | [Midjourney](https://www.midjourney.com) | Generate concept images from prompts | Mood boards and concepts | Paid — check website | Medium |
+| [Autodesk Revit](https://www.autodesk.com/products/revit/overview) | BIM modelling for buildings | Architects and engineers collaborating | Paid — check website | Hard |
+| [Lumion](https://lumion.com) | Fast architectural rendering and walkthroughs | Presenting designs to clients | Paid — check website | Medium |
 
 ## How to choose
 

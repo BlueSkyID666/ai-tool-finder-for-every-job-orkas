@@ -15,6 +15,9 @@ Search papers, summarise studies, and organise research literature.
 | [NotebookLM](https://notebooklm.google.com) | Ask questions about your own documents and sources | Studying uploaded papers | Free / paid — check website | Easy |
 | [Perplexity](https://www.perplexity.ai) | AI search engine with cited sources | Quick research with references | Free plan; paid plans available | Easy |
 
+| [Litmaps](https://www.litmaps.com) | Visual citation maps for papers | Finding key literature | Free plan; paid plans available | Easy |
+| [WolframAlpha](https://www.wolframalpha.com) | Computational knowledge engine | Calculations and data questions | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

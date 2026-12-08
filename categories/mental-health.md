@@ -14,6 +14,9 @@ Meditation, journaling, sleep, and emotional support tools. Not a replacement fo
 | [Day One](https://dayoneapp.com) | Private journaling app with prompts | Reflecting daily | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Journaling prompts and calming exercises | Self-reflection | Free plan; paid plans available | Easy |
 
+| [Sanvello](https://www.sanvello.com) | CBT-based tools for stress, anxiety and depression | Daily self-care routines | Free plan; paid plans available | Easy |
+| [Finch](https://finchcare.com) | Self-care app with mood tracking and exercises | Building gentle daily habits | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. These tools support wellbeing — they are not therapy.

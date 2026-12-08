@@ -14,6 +14,9 @@ Recording, editing, transcription, hosting, and promotion tools.
 | [Otter.ai](https://otter.ai) | Transcribe episodes automatically | Show notes and transcripts | Free plan; paid plans available | Easy |
 | [ElevenLabs](https://elevenlabs.io) | AI voices for intros and narration | Voiceovers | Free plan; paid plans available | Easy |
 
+| [Podbean](https://www.podbean.com) | Podcast hosting, distribution and monetisation | Publishing and growing a podcast | Free plan; paid plans available | Easy |
+| [Transistor](https://transistor.fm) | Podcast hosting with analytics and private podcasts | Professional podcasters and teams | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

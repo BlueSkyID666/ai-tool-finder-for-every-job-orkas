@@ -13,6 +13,8 @@ Menus, recipes, inventory, reservations, and restaurant operations.
 | [ChatGPT](https://chatgpt.com) | Recipe ideas, menu descriptions and staff training text | Ideas and writing | Free plan; paid plans available | Easy |
 | [Notion](https://www.notion.so) | Organise recipes, rotas and procedures | Kitchen documentation | Free plan; paid plans available | Easy |
 | [Google Gemini](https://gemini.google.com) | AI assistant for ideas and writing | Menu planning and research | Free plan; paid plans available | Easy |
+| [Square for Restaurants](https://squareup.com/us/en/restaurants) | Point of sale built for restaurants | Orders, payments and menus | Free plan; paid plans available | Easy |
+| [7shifts](https://www.7shifts.com) | Staff scheduling for restaurants | Managers planning shifts | Free plan; paid plans available | Easy |
 
 ## How to choose
 

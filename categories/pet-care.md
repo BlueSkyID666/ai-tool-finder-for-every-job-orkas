@@ -13,6 +13,9 @@ Pet health tracking, training, feeding, and finding pet services.
 | [Chewy](https://www.chewy.com) | Pet food, supplies and pharmacy delivery | Buying pet supplies | Prices vary | Easy |
 | [ChatGPT](https://chatgpt.com) | Training plans and care checklists | General pet questions | Free plan; paid plans available | Easy |
 
+| [Fi](https://tryfi.com) | GPS dog collar and activity tracking | Finding lost dogs and tracking exercise | Paid — check website | Easy |
+| [Whistle](https://www.whistle.com) | Pet GPS tracking and health monitoring | Dog owners wanting location alerts | Paid — check website | Easy |
+
 ## How to choose
 
 1. For illness or injury, see a veterinarian.

@@ -14,6 +14,9 @@ Press releases, media outreach and monitoring mentions.
 | [ChatGPT](https://chatgpt.com) | Draft press releases and pitches | First drafts of PR text | Free plan; paid plans available | Easy |
 | [Canva](https://www.canva.com) | Design press kits and media graphics | Visual press materials | Free plan; paid plans available | Easy |
 
+| [Meltwater](https://www.meltwater.com) | Media monitoring and PR analytics | Tracking brand coverage | Paid — check website | Medium |
+| [Brand24](https://brand24.com) | Social listening and mention tracking | Small PR teams | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

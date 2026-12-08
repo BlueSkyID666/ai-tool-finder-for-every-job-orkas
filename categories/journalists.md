@@ -14,6 +14,9 @@ Research, transcription, data visualisation, and writing support.
 | [Grammarly](https://www.grammarly.com) | Grammar, clarity and tone checking | Editing articles | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Summarise documents and draft questions | Research assistance | Free plan; paid plans available | Easy |
 
+| [Muck Rack](https://muckrack.com) | Media database and journalist portfolio tools | Finding sources and tracking coverage | Paid — check website | Medium |
+| [Pinpoint](https://journaliststudio.google.com/pinpoint) | Search and analyze large document collections | Investigative reporting research | Free — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

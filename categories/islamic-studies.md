@@ -15,6 +15,9 @@ Read the Quran, study hadith, learn Arabic, and find trusted Islamic learning.
 | [Yaqeen Institute](https://yaqeeninstitute.org) | Research papers and videos on Islamic topics | Deep study of faith questions | Free | Easy |
 | [IslamQA](https://islamqa.info) | Fatwa and Islamic Q&A in many languages | Finding answers with evidence | Free | Easy |
 
+| [AlQuran Cloud](https://alquran.cloud) | Quran text, translations and audio via web and API | Reading and building Quran apps | Free | Easy |
+| [IslamiCity](https://www.islamicity.org) | Islamic articles, prayer times and learning resources | General Islamic learning | Free | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

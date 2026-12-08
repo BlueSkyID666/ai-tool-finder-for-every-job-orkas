@@ -15,6 +15,8 @@ Solve problems step by step, graph functions, and learn maths interactively.
 | [Brilliant](https://brilliant.org) | Interactive courses in maths and science | Learning by solving problems | Free trial; paid plans available | Easy |
 | [Khan Academy](https://www.khanacademy.org) | Free lessons and practice for school maths | Students learning at their own pace | Free | Easy |
 
+| [Microsoft Math Solver](https://math.microsoft.com) | Step-by-step solutions for math problems | Homework help and checking work | Free | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

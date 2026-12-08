@@ -14,6 +14,9 @@ Team wikis, knowledge bases and internal documentation.
 | [Google Docs](https://docs.google.com) | Collaborative documents online | Simple shared documents | Free plan; paid plans available | Easy |
 | [Obsidian](https://obsidian.md) | Local markdown notes with linking | Personal knowledge management | Free; paid sync available | Medium |
 
+| [Mintlify](https://mintlify.com) | Modern developer documentation sites | API and product docs | Free plan; paid plans available | Medium |
+| [ReadMe](https://readme.com) | Interactive API documentation and developer hubs | API reference sites | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

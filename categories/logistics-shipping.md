@@ -14,6 +14,9 @@ Track shipments, compare freight, manage warehouses, and deliver online orders.
 | [Freightos](https://www.freightos.com) | Compare and book international freight rates | Getting freight quotes online | Free search; bookings paid | Medium |
 | [Descartes](https://www.descartes.com) | Logistics, routing and customs software | Delivery routing and compliance | Paid — check website | Hard |
 
+| [ShipStation](https://www.shipstation.com) | Shipping labels, rates and order management | E-commerce shipping teams | Paid — check website | Medium |
+| [Onfleet](https://onfleet.com) | Last-mile delivery management and route planning | Local delivery operations | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

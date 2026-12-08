@@ -14,6 +14,9 @@ Hiring, screening, onboarding, and people management tools.
 | [LinkedIn Recruiter](https://www.linkedin.com/talent/recruiter) | Search and message candidates on LinkedIn | Sourcing candidates | Paid — check website | Easy |
 | [ChatGPT](https://chatgpt.com) | Write job descriptions and interview questions | HR writing tasks | Free plan; paid plans available | Easy |
 
+| [Breezy HR](https://breezy.hr) | Applicant tracking and hiring pipelines | Small teams hiring staff | Free plan; paid plans available | Easy |
+| [Ashby](https://www.ashbyhq.com) | Recruiting platform with analytics | Growing companies hiring at scale | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

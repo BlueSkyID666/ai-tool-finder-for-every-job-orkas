@@ -13,6 +13,9 @@ Plant identification, care reminders, garden planning, and growing food.
 | [iNaturalist](https://www.inaturalist.org) | Identify plants/insects with community help | Nature identification | Free | Easy |
 | [ChatGPT](https://chatgpt.com) | Planting calendars and pest advice | Garden planning | Free plan; paid plans available | Easy |
 
+| [Seek by iNaturalist](https://www.inaturalist.org/pages/seek_app) | Identify plants and wildlife with your camera | Learning garden plants and insects | Free | Easy |
+| [GrowVeg](https://www.growveg.com) | Vegetable garden planner with planting calendars | Planning vegetable beds | Paid — check website | Easy |
+
 ## How to choose
 
 1. Check your local climate and season first.

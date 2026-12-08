@@ -14,6 +14,8 @@ Writing, editing, formatting and publishing books, including self-publishing.
 | [ProWritingAid](https://prowritingaid.com) | Grammar, style and manuscript reports | Editing and improving drafts | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Brainstorm outlines, summaries and marketing copy | Planning and first drafts | Free plan; paid plans available | Easy |
 | [Claude](https://claude.ai) | Long-document help, feedback and rewriting | Working with long manuscripts | Free plan; paid plans available | Easy |
+| [Vellum](https://vellum.pub) | Beautiful ebook and print book formatting | Indie authors formatting books | Paid — check website | Easy |
+| [IngramSpark](https://www.ingramspark.com) | Print-on-demand and book distribution | Authors reaching bookstores and libraries | Fees apply — check website | Medium |
 
 ## How to choose
 

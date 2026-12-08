@@ -15,6 +15,9 @@ Design books and print materials, write manuscripts, and publish to sell.
 | [IngramSpark](https://www.ingramspark.com) | Print-on-demand and global book distribution | Selling print books in bookstores | Fees apply — check website | Medium |
 | [Amazon KDP](https://kdp.amazon.com) | Publish ebooks and paperbacks on Amazon | Self-publishing on Amazon | Free to publish; royalties apply | Easy |
 
+| [Blurb](https://www.blurb.com) | Book printing for photo books and publications | Self-publishing printed books | Paid — check website | Easy |
+| [Lulu](https://www.lulu.com) | Print-on-demand books and ebooks | Authors selling books without stock | Paid per print — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

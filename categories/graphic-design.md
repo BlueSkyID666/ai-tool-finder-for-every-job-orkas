@@ -17,6 +17,9 @@ Social media posts, posters, logos, image editing, and AI image generation.
 | [remove.bg](https://www.remove.bg) | Remove image backgrounds automatically | Product photos and profile pictures | Free preview; paid plans available | Easy |
 | [Kittl](https://www.kittl.com) | Design logos, T-shirts, posters and social graphics with AI tools | Print-on-demand and logo design | Free plan; paid plans available | Easy |
 
+| [Photopea](https://www.photopea.com) | Free Photoshop-like editor in the browser | Editing layered design files | Free plan; paid plans available | Medium |
+| [Recraft](https://www.recraft.ai) | AI image and vector design generator | Icons, illustrations and brand graphics | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

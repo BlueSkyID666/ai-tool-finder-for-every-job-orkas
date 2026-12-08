@@ -14,6 +14,9 @@ Testing software: manual, automated, API and performance tests.
 | [TestRail](https://www.testrail.com) | Manage test cases and runs | Organizing QA work | Paid — check website | Medium |
 | [BrowserStack](https://www.browserstack.com) | Test on real browsers and devices | Cross-browser checking | Paid — check website | Easy |
 
+| [Katalon](https://katalon.com) | AI-assisted test automation platform | Web, mobile and API testing | Free plan; paid plans available | Medium |
+| [LambdaTest](https://www.lambdatest.com) | Cloud cross-browser and device testing | Testing on many browsers/devices | Free plan; paid plans available | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

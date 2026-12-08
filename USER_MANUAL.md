@@ -11,7 +11,7 @@ This manual explains, step by step, how to use this repository to find the right
 Instead of searching Google for hours and trying random tools, you open your category, compare a few tools side by side, and pick the one that fits your work, your budget, and your skill level.
 
 - **107 categories**
-- **793 tool entries**
+- **1,000 tool entries**
 - Every tool includes: what it does, who it is best for, free/paid information, difficulty level, and a link to its official website.
 
 You do not need a GitHub account to read it. A GitHub account is only needed if you want to suggest changes (see Section 8).

@@ -18,6 +18,8 @@ Cutting video, captions, voiceover, short clips, and AI-generated video.
 | [ElevenLabs](https://elevenlabs.io) | Generate realistic AI voices and dub audio | Voiceover and narration | Free plan; paid plans available | Easy |
 | [Pictory](https://pictory.ai) | Turn scripts and articles into videos with stock footage | Faceless YouTube and marketing videos | Paid — check website | Easy |
 
+| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional editing, colour and audio suite | Serious editors on a budget | Free version; paid Studio version | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

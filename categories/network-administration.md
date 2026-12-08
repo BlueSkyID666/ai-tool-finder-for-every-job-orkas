@@ -14,6 +14,9 @@ Monitoring networks, configuring devices and fixing connectivity.
 | [PuTTY](https://www.putty.org) | SSH and Telnet client for devices | Connecting to routers and servers | Free | Medium |
 | [Nmap](https://nmap.org) | Discover hosts and open ports | Network inventory and audits | Free open source | Medium |
 
+| [Nagios](https://www.nagios.com) | Infrastructure and network monitoring | IT teams watching servers and services | Free and paid options — check website | Medium |
+| [ManageEngine](https://www.manageengine.com) | IT management, network monitoring and help desk tools | Managing business IT systems | Free trials; paid plans available | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

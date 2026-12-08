@@ -13,6 +13,8 @@ Creating and managing paid ads on search and social media.
 | [TikTok Ads Manager](https://ads.tiktok.com) | Advertise on TikTok | Short-video advertising | Pay for ads | Medium |
 | [LinkedIn Campaign Manager](https://www.linkedin.com/campaignmanager) | Advertise to professionals on LinkedIn | B2B advertising | Pay for ads | Medium |
 | [ChatGPT](https://chatgpt.com) | Ad copy ideas and audience angles | Writing ad text | Free plan; paid plans available | Easy |
+| [Microsoft Advertising](https://ads.microsoft.com) | Ads on Bing and partner sites | Search advertisers reaching Bing users | Pay per click — check website | Medium |
+| [Snapchat Ads](https://forbusiness.snapchat.com) | Ads reaching Snapchat's young audience | Brands targeting younger users | Pay per result — check website | Medium |
 
 ## How to choose
 

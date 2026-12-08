@@ -15,6 +15,9 @@ Write better emails, manage inbox, schedule meetings, and save time.
 | [Calendly](https://calendly.com) | Share a link so people book meetings with you | Scheduling without emails | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Draft, shorten and reply to emails | Email writing help | Free plan; paid plans available | Easy |
 
+| [Spark](https://sparkmailapp.com) | Smart email app with priority inbox and reminders | Managing busy inboxes | Free plan; paid plans available | Easy |
+| [Boomerang](https://www.boomeranggmail.com) | Email scheduling, reminders and follow-ups for Gmail | Following up on important mail | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Use AI drafts, but read before sending.

@@ -13,6 +13,8 @@ Flight planning, live tracking, weather, and pilot tools.
 | [Tomorrow.io](https://www.tomorrow.io) | Weather intelligence and forecasting | Weather decisions for operations | Paid — check website | Hard |
 | [Garmin](https://www.garmin.com) | Aviation GPS, apps and avionics | Pilot navigation equipment | Products paid | Medium |
 | [Spire](https://spire.com) | Satellite data for aviation, maritime and weather | Tracking beyond ground radar | Paid — check website | Hard |
+| [Jeppesen](https://www.jeppesen.com) | Charts and flight planning data | Pilots and flight operations | Paid — check website | Medium |
+| [AirNav](https://www.airnav.com) | Airport and navigation aid information | Pilots planning flights in the US | Free | Easy |
 
 ## How to choose
 

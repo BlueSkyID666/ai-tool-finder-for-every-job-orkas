@@ -14,6 +14,9 @@ Writing film, TV and video scripts in correct format.
 | [ChatGPT](https://chatgpt.com) | Loglines, outlines and dialogue ideas | Brainstorming story ideas | Free plan; paid plans available | Easy |
 | [Claude](https://claude.ai) | Story feedback and scene rewriting help | Improving scenes and structure | Free plan; paid plans available | Easy |
 
+| [Fade In](https://www.fadeinpro.com) | Professional screenwriting software | Film and TV writers | Free trial; paid licence | Easy |
+| [Highland Pro](https://quoteunquoteapps.com/highland) | Distraction-free screenwriting app for Mac | Writers who like plain text | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,8 @@ Buy, trade and track crypto, and analyse blockchain data. Crypto is risky — ne
 | [Glassnode](https://glassnode.com) | On-chain blockchain data and indicators | Serious market research | Free plan; paid plans available | Hard |
 | [Nansen](https://www.nansen.ai) | Blockchain analytics and wallet tracking | Following smart-money wallets | Paid — check website | Hard |
 | [Dune](https://dune.com) | Query and chart public blockchain data | Custom crypto dashboards | Free plan; paid plans available | Hard |
+| [CoinGecko](https://www.coingecko.com) | Crypto prices, charts and market data | Tracking coins and exchanges | Free plan; paid plans available | Easy |
+| [Ledger](https://www.ledger.com) | Hardware wallets for storing crypto offline | Keeping crypto keys secure | Paid device — check website | Medium |
 
 ## How to choose
 

@@ -14,6 +14,9 @@ Improving search rankings with keyword research and content tools.
 | [Screaming Frog](https://www.screamingfrog.co.uk/seo-spider) | Crawl websites to find technical SEO issues | Technical audits | Free version; paid version available | Medium |
 | [Surfer SEO](https://surferseo.com) | Optimize content against top-ranking pages | Writing SEO articles | Paid — check website | Medium |
 
+| [Mangools](https://mangools.com) | Keyword research and SERP analysis suite | Beginners and small sites | Paid — check website | Easy |
+| [Yoast SEO](https://yoast.com) | WordPress SEO plugin with AI features | WordPress site owners | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

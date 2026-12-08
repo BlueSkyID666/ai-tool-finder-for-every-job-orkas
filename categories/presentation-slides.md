@@ -15,6 +15,9 @@ Create slides, pitch decks, and presentations quickly with AI.
 | [Slidesgo](https://slidesgo.com) | Free presentation templates for Slides/PowerPoint | Students and teachers | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Outline, speaker notes and slide text | Planning your talk | Free plan; paid plans available | Easy |
 
+| [Pitch](https://pitch.com) | Collaborative presentation maker for teams | Modern team decks | Free plan; paid plans available | Easy |
+| [Prezi](https://prezi.com) | Zooming, non-linear presentations | Visual storytelling presentations | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the outline, not the design.

@@ -13,6 +13,8 @@ Try makeup virtually, edit selfies, and find shades that match your skin.
 | [Perfect Corp](https://www.perfectcorp.com) | AI beauty tech: virtual try-on and skin analysis | Brands and salons offering try-on | Paid — check website | Medium |
 | [ModiFace](https://modiface.com) | Augmented-reality makeup and hair try-on | Beauty brands and retailers | Paid — check website | Medium |
 | [StyleDNA](https://styledna.ai) | AI personal stylist and colour analysis | Finding colours and outfits that suit you | Free plan; paid plans available | Easy |
+| [YouCam Makeup](https://www.perfectcorp.com/consumer/apps/ymk) | Virtual makeup try-on with AI | Testing looks before buying | Free plan; paid plans available | Easy |
+| [Fotor](https://www.fotor.com) | AI photo retouching and beauty filters | Quick portrait touch-ups | Free plan; paid plans available | Easy |
 
 ## How to choose
 

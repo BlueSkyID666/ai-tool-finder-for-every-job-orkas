@@ -14,6 +14,9 @@ Prepare and file tax returns, track deductions, and manage business tax.
 | [Avalara](https://www.avalara.com) | Sales-tax calculation and compliance automation | Online stores and businesses | Paid — check website | Hard |
 | [April](https://www.getapril.com) | Embedded tax filing inside banking apps | Banks offering tax filing | Paid — check website | Hard |
 
+| [TaxSlayer](https://www.taxslayer.com) | Online tax filing software | US individual filers | Paid — check website | Easy |
+| [Drake Tax](https://www.drakesoftware.com) | Professional tax preparation software | Tax preparers and firms | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

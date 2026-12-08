@@ -14,6 +14,9 @@ Prospecting, outreach, call analysis, and CRM tools for sales teams.
 | [Clay](https://www.clay.com) | Enrich lead data and personalise outreach | Data-driven prospecting | Paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Draft outreach emails and call scripts | Writing sales copy | Free plan; paid plans available | Easy |
 
+| [Pipedrive](https://www.pipedrive.com) | Visual sales pipeline CRM | Small sales teams | Paid — check website | Easy |
+| [ZoomInfo](https://www.zoominfo.com) | B2B contact and company data | Prospecting and lead enrichment | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

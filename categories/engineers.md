@@ -14,6 +14,9 @@ Calculation, simulation, CAD, and technical writing support for engineers.
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources | Standards and technical research | Free plan; paid plans available | Easy |
 | [Notion](https://www.notion.so) | Notes, docs and project wikis with AI | Documentation | Free plan; paid plans available | Easy |
 
+| [Ansys](https://www.ansys.com) | Engineering simulation software | Testing designs before building | Paid — check website | Medium |
+| [Onshape](https://www.onshape.com) | Cloud CAD for product design teams | Collaborative 3D design | Free plan; paid plans available | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -15,6 +15,8 @@ Mental-health support, therapy access, meditation, and mood tracking. These tool
 | [Talkspace](https://www.talkspace.com) | Online therapy by message and video | Flexible therapy access | Paid — check website | Easy |
 | [MindDoc](https://minddoc.com) | Mood tracking and mental-health courses | Tracking wellbeing over time | Free plan; paid plans available | Easy |
 
+| [Psychology Today](https://www.psychologytoday.com) | Therapist directory and mental-health articles | Finding a qualified therapist | Free to browse — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ Budget, track spending, save money, and plan for the future.
 | [Credit Karma](https://www.creditkarma.com) | Free credit scores and financial product offers | Checking credit health | Free — check website | Easy |
 | [PocketSmith](https://www.pocketsmith.com) | Forecast future bank balances with budgets | Long-term cash-flow planning | Free plan; paid plans available | Medium |
 
+| [Goodbudget](https://goodbudget.com) | Envelope-style budgeting app | Households planning spending | Free plan; paid plans available | Easy |
+| [Simplifi by Quicken](https://www.quicken.com/products/simplifi) | Budgeting, spending tracking and savings goals | Seeing all money in one place | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ MCQs, flashcards, mock tests, and study plans for school and job exams.
 | [NotebookLM](https://notebooklm.google.com) | Turn your notes into quizzes and summaries | Revision from own notes | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Generate MCQs, explanations and study plans | Practice questions | Free plan; paid plans available | Easy |
 
+| [Brainscape](https://www.brainscape.com) | Flashcard study with spaced repetition | Memorizing facts for exams | Free plan; paid plans available | Easy |
+| [Magoosh](https://magoosh.com) | Online test prep courses and practice questions | GRE, GMAT and other exams | Paid — check website | Easy |
+
 ## How to choose
 
 1. Test yourself — do not only re-read notes.

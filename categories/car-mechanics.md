@@ -13,6 +13,8 @@ Understand car problems, read diagnostic codes, estimate repairs, and maintain v
 | [RepairPal](https://repairpal.com) | Repair price estimates and certified shops | Knowing a fair repair price | Free estimates; repairs paid | Easy |
 | [CarMD](https://www.carmd.com) | Diagnostic tools and repair cost information | Check-engine light diagnosis | Paid — check website | Medium |
 | [YourMechanic](https://www.yourmechanic.com) | Book mobile mechanics for repairs and inspection | Repairs at home | Services paid | Easy |
+| [BlueDriver](https://www.bluedriver.com) | OBD2 scanner with repair reports | DIY diagnosis of check-engine lights | Paid device — check website | Easy |
+| [ALLDATA](https://www.alldata.com) | OEM repair manuals and diagrams | Professional repair shops | Paid — check website | Medium |
 
 ## How to choose
 

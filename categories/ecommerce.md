@@ -14,6 +14,9 @@ Online stores, marketing, support, and product content tools.
 | [Canva](https://www.canva.com) | Design product images and ads | Store graphics | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Write product copy and FAQs | Store content | Free plan; paid plans available | Easy |
 
+| [BigCommerce](https://www.bigcommerce.com) | Online store platform with built-in selling tools | Growing online stores | Paid — check website | Medium |
+| [Wix](https://www.wix.com) | Website builder with online store features | Small shops starting online | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ Listings, client follow-up, virtual tours, and marketing for agents and brokers.
 | [Canva](https://www.canva.com) | Design listing flyers and social posts | Property marketing design | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Write listing descriptions and client emails | Copywriting help | Free plan; paid plans available | Easy |
 
+| [Redfin](https://www.redfin.com) | Property search with market data | Buyers and sellers in the US | Free to browse | Easy |
+| [Compass](https://www.compass.com) | Real estate platform with agent tools | Agents and home buyers | Free to browse | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -17,6 +17,9 @@ Websites, templates, coding help, and building apps with AI.
 | [WordPress.com](https://wordpress.com) | Create blogs and business websites with themes and AI help | Blogs and small business sites | Free plan; paid plans available | Easy |
 | [Figma](https://www.figma.com) | Design website and app interfaces, with AI features | Planning a site before building it | Free plan; paid plans available | Medium |
 
+| [v0 by Vercel](https://v0.dev) | Generate UI and web apps from prompts | Rapid prototyping | Free plan; paid plans available | Easy |
+| [Bubble](https://bubble.io) | No-code web app builder | Building apps without code | Free plan; paid plans available | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

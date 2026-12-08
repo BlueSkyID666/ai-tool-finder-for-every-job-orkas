@@ -15,6 +15,9 @@ Game engines, AI art, NPCs, code help, and making games faster.
 | [GitHub Copilot](https://github.com/features/copilot) | AI coding assistant inside your editor | Writing game code faster | Free plan; paid plans available | Medium |
 | [ChatGPT](https://chatgpt.com) | Story, quest, dialogue and code ideas | Game design brainstorming | Free plan; paid plans available | Easy |
 
+| [Construct](https://www.construct.net) | No-code 2D game maker in the browser | Beginners making 2D games | Free plan; paid plans available | Easy |
+| [RPG Maker](https://www.rpgmakerweb.com) | Tool for building role-playing games | Story-based RPG games | Paid — check website | Easy |
+
 ## How to choose
 
 1. Pick one engine and finish a tiny game before switching.

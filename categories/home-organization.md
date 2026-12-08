@@ -14,6 +14,9 @@ Decluttering, routines, cleaning schedules and home management.
 | [ChatGPT](https://chatgpt.com) | Declutter plans and cleaning schedules | Step-by-step home plans | Free plan; paid plans available | Easy |
 | [Tody](https://todyapp.com) | Cleaning schedule that adapts to your home | Keeping cleaning on track | Paid — check website | Easy |
 
+| [Cozi](https://www.cozi.com) | Family calendar, lists and meal planning | Organizing family schedules | Free plan; paid plans available | Easy |
+| [Any.do](https://www.any.do) | To-do lists, reminders and daily planning | Personal and household tasks | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

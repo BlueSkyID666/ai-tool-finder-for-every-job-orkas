@@ -14,6 +14,9 @@ Planning, tasks, timelines, and team collaboration tools.
 | [Smartsheet](https://www.smartsheet.com) | Spreadsheet-style project management | Enterprise planning | Paid — check website | Medium |
 | [Motion](https://www.usemotion.com) | AI calendar and task scheduling | Busy individuals and teams | Paid — check website | Easy |
 
+| [Wrike](https://www.wrike.com) | Work management with tasks, timelines and reports | Larger teams with complex projects | Free plan; paid plans available | Medium |
+| [Basecamp](https://basecamp.com) | Simple project communication, to-dos and files | Small teams wanting less complexity | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ Weddings, conferences, invitations, tickets, and event promotion.
 | [Trello](https://trello.com) | Boards to organise tasks and vendors | Event task tracking | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Checklists, speeches and invitation wording | Planning help | Free plan; paid plans available | Easy |
 
+| [Whova](https://whova.com) | Event app for agendas, networking and check-in | Conferences and community events | Paid — check website | Medium |
+| [Bizzabo](https://www.bizzabo.com) | Event management platform for in-person and virtual events | Business conferences | Paid — check website | Medium |
+
 ## How to choose
 
 1. Make a checklist with dates and owners.

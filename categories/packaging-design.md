@@ -14,6 +14,9 @@ Designing boxes, labels and product packaging.
 | [Blender](https://www.blender.org) | Free 3D modeling and rendering | Custom 3D packaging visuals | Free | Hard |
 | [Leonardo AI](https://leonardo.ai) | Generate packaging concept images | Early design ideas | Free plan; paid plans available | Medium |
 
+| [Esko](https://www.esko.com) | Professional packaging design and prepress software | Print-ready packaging workflows | Paid — check website | Medium |
+| [Packly](https://www.pack.ly) | Online custom packaging design and printing | Small brands ordering custom boxes | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

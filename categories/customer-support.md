@@ -13,6 +13,8 @@ Help desks, chatbots, and AI agents for support teams.
 | [Ada](https://www.ada.cx) | AI customer service agent | Automating common questions | Paid — check website | Medium |
 | [Forethought](https://forethought.ai) | AI support automation platform | Large support operations | Paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Draft replies and help articles | Writing support content | Free plan; paid plans available | Easy |
+| [Drift](https://www.drift.com) | Conversational chat for sales and support | Websites chatting with visitors | Paid — check website | Medium |
+| [Kustomer](https://www.kustomer.com) | CRM-style customer service platform | Support teams with many channels | Paid — check website | Medium |
 
 ## How to choose
 

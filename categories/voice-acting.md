@@ -15,6 +15,9 @@ AI voices, dubbing, voice cloning, and narration for videos and audiobooks.
 | [CapCut](https://www.capcut.com) | Video editing with text-to-speech voices | Short video voiceover | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Write and improve voiceover scripts | Script writing | Free plan; paid plans available | Easy |
 
+| [WellSaid Labs](https://wellsaidlabs.com) | Realistic AI voiceovers for business | Corporate narration | Paid — check website | Easy |
+| [LOVO AI](https://lovo.ai) | AI voice generator with many voices | Videos and ads voiceover | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Listen to sample voices in your language first.

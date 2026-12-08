@@ -13,6 +13,8 @@ Making websites, documents and media usable for everyone.
 | [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker) | Check text color contrast ratios | Readable color choices | Free | Easy |
 | [Microsoft Accessibility Checker](https://support.microsoft.com/en-us/office/improve-accessibility-with-the-accessibility-checker-a16f6de0-2f39-4a2b-8bd8-5ad801426c7f) | Find accessibility issues in Office documents | Accessible Word and PowerPoint files | Included with Microsoft 365 — check website | Easy |
 | [Otter.ai](https://otter.ai) | Automatic captions and transcripts | Accessible meetings and media | Free plan; paid plans available | Easy |
+| [Accessibility Insights](https://accessibilityinsights.io) | Guided accessibility testing for web and Windows apps | Developers and testers | Free | Medium |
+| [Stark](https://www.getstark.co) | Accessibility checks inside design tools | Designers checking contrast and focus order | Free plan; paid plans available | Easy |
 
 ## How to choose
 

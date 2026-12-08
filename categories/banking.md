@@ -13,6 +13,8 @@ Credit decisions, fraud prevention, document checks, and customer service for ba
 | [Socure](https://www.socure.com) | Identity verification and fraud prevention | Stopping fake accounts | Paid — check website | Hard |
 | [Feedzai](https://feedzai.com) | AI fraud and financial-crime prevention | Banks fighting fraud | Paid — check website | Hard |
 | [Kasisto](https://kasisto.com) | Conversational AI assistants for banking | Customer-service chatbots | Paid — check website | Hard |
+| [nCino](https://www.ncino.com) | Cloud banking platform for lending and onboarding | Banks digitising loan processes | Paid — check website | Hard |
+| [Mambu](https://mambu.com) | Cloud core banking platform | Digital banks and lenders | Paid — check website | Hard |
 
 ## How to choose
 

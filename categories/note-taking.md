@@ -15,6 +15,9 @@ Capture ideas, meeting notes, summaries, and organise knowledge.
 | [NotebookLM](https://notebooklm.google.com) | Ask questions about your own documents and notes | Studying your sources | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Summarise and organise rough notes | Cleaning up notes | Free plan; paid plans available | Easy |
 
+| [Bear](https://bear.app) | Clean markdown notes app for Apple devices | Writers who like simple notes | Free plan; paid plans available | Easy |
+| [Joplin](https://joplinapp.org) | Open-source notes with sync and encryption | Privacy-focused note taking | Free; paid sync options available | Easy |
+
 ## How to choose
 
 1. Pick one app and use it for everything.

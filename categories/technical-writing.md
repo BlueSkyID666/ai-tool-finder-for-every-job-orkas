@@ -14,6 +14,9 @@ Writing manuals, guides and help content for products.
 | [Grammarly](https://www.grammarly.com) | Grammar and clarity checks | Polishing technical text | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Draft procedures and simplify explanations | First drafts of guides | Free plan; paid plans available | Easy |
 
+| [Confluence](https://www.atlassian.com/software/confluence) | Team wiki and documentation workspace | Internal docs and guides | Free plan; paid plans available | Medium |
+| [Sphinx](https://www.sphinx-doc.org) | Documentation generator for projects | Software documentation | Free | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -13,6 +13,8 @@ Learning lines, rehearsing scenes and preparing auditions.
 | [Actors Access](https://actorsaccess.com) | Submit for casting breakdowns | Professional audition submissions | Free / paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Character research and monologue ideas | Preparing roles and auditions | Free plan; paid plans available | Easy |
 | [YouTube](https://www.youtube.com) | Watch performances, classes and scene study | Learning by watching | Free; paid plans available | Easy |
+| [Casting Networks](https://www.castingnetworks.com) | Casting calls and actor profiles | Actors finding auditions | Free plan; paid plans available | Easy |
+| [Spotlight](https://www.spotlight.com) | Casting directory used by agents and casting directors | Professional actors, mainly UK/Europe | Paid — check website | Easy |
 
 ## How to choose
 

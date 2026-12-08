@@ -17,6 +17,8 @@ Study help, notes, quizzes, lesson plans, and presentations.
 | [Curipod](https://curipod.com) | Create interactive lessons and student activities | Engaging classroom lessons | Free plan; paid plans available | Easy |
 | [Socratic by Google](https://socratic.org) | Get explanations for homework questions by subject | Quick homework explanations | Free | Easy |
 
+| [Khan Academy](https://www.khanacademy.org) | Free lessons and practice across subjects | Self-paced learning | Free | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

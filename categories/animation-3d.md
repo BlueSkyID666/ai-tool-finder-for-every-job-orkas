@@ -14,6 +14,8 @@
 | [Adobe Character Animator](https://www.adobe.com/products/character-animator.html) | Animate characters with your face and voice | 2D talking characters | Paid — check website | Medium |
 | [Meshy](https://www.meshy.ai) | Generate 3D models from text and images | Game and 3D assets | Free plan; paid plans available | Easy |
 | [Spline](https://spline.design) | Design interactive 3D for websites | Web 3D scenes | Free plan; paid plans available | Medium |
+| [Houdini](https://www.sidefx.com) | Procedural 3D animation and visual effects | VFX artists and studios | Free apprentice version; paid plans available | Hard |
+| [Cascadeur](https://cascadeur.com) | Physics-assisted character animation | Animators making realistic movement | Free plan; paid plans available | Medium |
 
 ## How to choose
 

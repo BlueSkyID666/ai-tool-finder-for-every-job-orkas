@@ -14,6 +14,9 @@ Drug information, interaction checking, and patient counselling support.
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources | Researching new medicines | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Draft patient leaflets and explanations in plain language | Patient counselling material | Free plan; paid plans available | Easy |
 
+| [GoodRx](https://www.goodrx.com) | Prescription price comparison and coupons | Helping patients afford medicines | Free plan; paid plans available | Easy |
+| [DrugBank](https://go.drugbank.com) | Detailed drug data and interaction information | Deep drug research | Free and paid options — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

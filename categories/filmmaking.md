@@ -14,6 +14,9 @@ Planning, shooting and finishing films and short videos.
 | [Luma Dream Machine](https://lumalabs.ai) | Generate video from text and images | Concept shots and previz | Free plan; paid plans available | Easy |
 | [ElevenLabs](https://elevenlabs.io) | AI voiceover and dubbing | Narration and voice work | Free plan; paid plans available | Easy |
 
+| [Pika](https://pika.art) | AI video generation from text and images | Short creative film clips | Free plan; paid plans available | Easy |
+| [CapCut](https://www.capcut.com) | Video editor with captions and effects | Quick edits and social videos | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

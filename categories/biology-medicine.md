@@ -13,6 +13,8 @@ Protein structures, lab data, medical literature, and scientific figures.
 | [SnapGene](https://www.snapgene.com) | Plan, visualise and document DNA cloning | Molecular biology labs | Paid — check website | Medium |
 | [NCBI BLAST](https://blast.ncbi.nlm.nih.gov) | Compare DNA or protein sequences against databases | Identifying sequences | Free | Hard |
 | [Geneious](https://www.geneious.com) | Sequence analysis and molecular biology software | Genomics research | Paid — check website | Hard |
+| [UniProt](https://www.uniprot.org) | Protein sequence and function database | Researchers studying proteins | Free | Medium |
+| [ImageJ](https://imagej.net) | Scientific image analysis | Analysing microscopy images | Free | Medium |
 
 ## How to choose
 

@@ -15,6 +15,9 @@ AI songs, beats, mixing, mastering, and music for videos.
 | [FL Studio](https://www.image-line.com) | Professional music production software | Beat making and production | Paid — check website | Hard |
 | [ChatGPT](https://chatgpt.com) | Lyrics, chord ideas and song structure help | Songwriting | Free plan; paid plans available | Easy |
 
+| [Boomy](https://boomy.com) | AI song creation and release tools | Beginners making full tracks | Free plan; paid plans available | Easy |
+| [Mubert](https://mubert.com) | AI-generated royalty-free music streams | Background music for content | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Use AI songs for ideas, then make them your own.

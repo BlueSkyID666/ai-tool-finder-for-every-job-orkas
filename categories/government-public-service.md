@@ -14,6 +14,9 @@ Digital services, permits, records, and communication for public agencies.
 | [Accela](https://www.accela.com) | Permitting, licensing and code enforcement | Building permits and licences | Paid — check website | Hard |
 | [CivicPlus](https://www.civicplus.com) | Websites and digital services for local government | City websites and resident services | Paid — check website | Medium |
 
+| [SeeClickFix](https://seeclickfix.com) | Residents report local issues like potholes to cities | City service requests | Check website | Easy |
+| [ServiceNow](https://www.servicenow.com) | Workflow platform used by public agencies | Managing citizen service requests | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

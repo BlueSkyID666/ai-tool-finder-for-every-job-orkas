@@ -13,6 +13,9 @@ Meal plans, calorie tracking, recipes, and healthy eating help.
 | [Whisk](https://whisk.com) | Save recipes and build shopping lists | Home cooking | Free | Easy |
 | [ChatGPT](https://chatgpt.com) | Meal ideas from ingredients you have | Cooking inspiration | Free plan; paid plans available | Easy |
 
+| [Lose It!](https://www.loseit.com) | Calorie counting and weight-loss tracking | Simple food logging | Free plan; paid plans available | Easy |
+| [Lifesum](https://lifesum.com) | Meal plans, recipes and nutrition tracking | Healthy eating habits | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. For medical diets, talk to a doctor or dietitian.

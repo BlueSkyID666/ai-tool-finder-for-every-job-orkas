@@ -14,6 +14,9 @@ Machine translation, CAT tools, and language quality checking.
 | [SYSTRAN](https://www.systrangroup.com) | Machine translation for enterprises | Secure business translation | Paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Translate with context and tone control | Nuanced, informal translation | Free plan; paid plans available | Easy |
 
+| [Yandex Translate](https://translate.yandex.com) | Online text and document translation | Quick everyday translation | Free | Easy |
+| [Reverso](https://www.reverso.net) | Translation with real example sentences | Checking natural phrasing | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

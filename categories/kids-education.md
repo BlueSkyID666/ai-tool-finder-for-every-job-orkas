@@ -14,6 +14,9 @@ Safe learning apps, stories, maths and reading for children.
 | [Epic](https://www.getepic.com) | Digital library of kids' books and audiobooks | Reading habit | Paid — check website | Easy |
 | [ChatGPT](https://chatgpt.com) | Parents create stories, quizzes and activities | Parents and teachers | Free plan; paid plans available | Easy |
 
+| [PBS KIDS](https://pbskids.org) | Educational games and videos for children | Safe learning games for young kids | Free | Easy |
+| [Code.org](https://code.org) | Free coding lessons for school students | Kids learning programming basics | Free | Easy |
+
 ## How to choose
 
 1. Parents should supervise AI use by children.

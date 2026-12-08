@@ -14,6 +14,8 @@ Deploying apps, containers, CI/CD and cloud infrastructure.
 | [Microsoft Azure](https://azure.microsoft.com) | Microsoft cloud services | Enterprise cloud hosting | Pay for usage | Hard |
 | [Google Cloud](https://cloud.google.com) | Google cloud services | Apps, data and AI hosting | Pay for usage | Hard |
 | [Datadog](https://www.datadoghq.com) | Monitoring, logs and alerts | Watching production systems | Paid — check website | Medium |
+| [Ansible](https://www.ansible.com) | Automation for servers and configuration | Sysadmins automating repetitive setup | Free open source; paid plans available | Medium |
+| [Grafana](https://grafana.com) | Dashboards for metrics and logs | Monitoring systems visually | Free plan; paid plans available | Medium |
 
 ## How to choose
 

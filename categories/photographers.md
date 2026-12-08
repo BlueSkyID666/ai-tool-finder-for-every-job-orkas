@@ -14,6 +14,9 @@ Photo editing, culling, retouching, and delivery tools.
 | [Imagen](https://imagen-ai.com) | AI editing that learns your style | High-volume editing | Paid — check website | Easy |
 | [remove.bg](https://www.remove.bg) | Remove backgrounds automatically | Product and portrait cutouts | Free preview; paid plans available | Easy |
 
+| [Capture One](https://www.captureone.com) | Professional RAW photo editing and tethering | Studio and commercial photographers | Paid — check website | Medium |
+| [DxO PhotoLab](https://www.dxo.com) | RAW editing with strong noise reduction | Low-light and high-ISO photos | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

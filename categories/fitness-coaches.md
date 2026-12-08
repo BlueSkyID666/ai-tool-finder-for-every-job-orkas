@@ -14,6 +14,9 @@ Workout plans, client coaching, form checks, and fitness business tools.
 | [Fitbod](https://fitbod.me) | AI-generated gym workouts based on your progress | Personalised training | Paid — check website | Easy |
 | [ChatGPT](https://chatgpt.com) | Workout plans and client message drafts | Planning sessions | Free plan; paid plans available | Easy |
 
+| [MyFitnessPal](https://www.myfitnesspal.com) | Food, calorie and exercise tracking | Clients tracking nutrition | Free plan; paid plans available | Easy |
+| [Everfit](https://everfit.io) | Coaching platform for workouts and client check-ins | Online fitness coaches | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. AI plans do not replace a qualified coach or doctor.

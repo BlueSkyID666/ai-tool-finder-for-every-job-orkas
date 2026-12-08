@@ -13,6 +13,8 @@ Creating comics, manga and webtoons from script to finished pages.
 | [Anifusion](https://anifusion.ai) | AI manga and comic generation tools | Turning ideas into panels | Free / paid — check website | Easy |
 | [WEBTOON Canvas](https://www.webtoons.com/en/canvas) | Publish webcomics to a large audience | Publishing and readers | Free to publish | Easy |
 | [ChatGPT](https://chatgpt.com) | Story outlines and dialogue help | Planning chapters | Free plan; paid plans available | Easy |
+| [Procreate](https://procreate.com) | Drawing and painting app for iPad | Comic artists drawing on iPad | Paid — check website | Easy |
+| [ibis Paint](https://ibispaint.com) | Drawing app with manga tools and materials | Manga artists on phone and tablet | Free plan; paid plans available | Easy |
 
 ## How to choose
 

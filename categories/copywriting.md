@@ -13,6 +13,8 @@ Writing sales pages, emails, ads and product descriptions.
 | [Claude](https://claude.ai) | Long, natural writing and editing | Polishing important copy | Free plan; paid plans available | Easy |
 | [Grammarly](https://www.grammarly.com) | Grammar, tone and clarity checks | Final proofreading | Free plan; paid plans available | Easy |
 | [Hemingway Editor](https://hemingwayapp.com) | Make writing clear and simple | Simplifying hard sentences | Free online; paid app | Easy |
+| [Rytr](https://rytr.me) | AI writing for ads, emails and posts | Quick short-form copy | Free plan; paid plans available | Easy |
+| [Anyword](https://anyword.com) | AI copy with performance prediction | Marketers testing ad and landing copy | Paid — check website | Medium |
 
 ## How to choose
 

@@ -14,6 +14,9 @@ Designing logos and building a consistent brand identity.
 | [Ideogram](https://ideogram.ai) | Generate logo concepts with readable text | Logo idea exploration | Free plan; paid plans available | Easy |
 | [Brandmark](https://brandmark.io) | AI logo and identity generator | Fast brand concepts | Paid — check website | Easy |
 
+| [DesignEvo](https://www.designevo.com) | Online logo maker with templates | Quick starter logos | Free plan; paid plans available | Easy |
+| [FreeLogoDesign](https://www.freelogodesign.org) | Logo maker with editable templates | Small businesses on a budget | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ Build family trees, search records, and read historical newspapers.
 | [Chronicling America](https://chroniclingamerica.loc.gov) | Free historic US newspapers from the Library of Congress | US history research | Free | Easy |
 | [Fold3](https://www.fold3.com) | Military records and stories | Researching soldiers in the family | Paid — check website | Medium |
 
+| [WikiTree](https://www.wikitree.com) | Free shared family tree built by volunteers | Building and sharing family history | Free | Easy |
+| [GenealogyBank](https://www.genealogybank.com) | Historical newspaper and record archives | Finding ancestors in old newspapers | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ Planning weddings: budgets, guest lists, vendors and timelines.
 | [Google Sheets](https://sheets.google.com) | Budgets, guest lists and timelines | Custom planning spreadsheets | Free | Easy |
 | [ChatGPT](https://chatgpt.com) | Speeches, timelines and checklist ideas | Planning help and wording | Free plan; paid plans available | Easy |
 
+| [Minted](https://www.minted.com) | Wedding invitations and stationery | Invites and paper goods | Paid — check website | Easy |
+| [Appy Couple](https://appycouple.com) | Wedding website and guest management | Organising guests and RSVPs | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

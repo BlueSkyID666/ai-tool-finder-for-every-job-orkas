@@ -14,6 +14,9 @@ Shift planning, study help, documentation, and quick reference tools for nursing
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources | Checking facts and guidelines | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Explain topics, draft text and create study questions | Study help and writing | Free plan; paid plans available | Easy |
 
+| [Medscape](https://www.medscape.com) | Drug references, clinical news and education | Quick clinical reference checks | Free with account — check website | Easy |
+| [Nurse.com](https://www.nurse.com) | Nursing jobs, education and career resources | Career growth and continuing education | Free and paid options — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

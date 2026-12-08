@@ -14,6 +14,9 @@ Trip itineraries, flights, hotels, maps, and travel budgets.
 | [Google Maps](https://maps.google.com) | Navigation, places and saved lists | Getting around | Free | Easy |
 | [ChatGPT](https://chatgpt.com) | Day-by-day itineraries and packing lists | Trip ideas | Free plan; paid plans available | Easy |
 
+| [Airbnb](https://www.airbnb.com) | Book homes and experiences worldwide | Stays beyond hotels | Paid bookings | Easy |
+| [Rome2Rio](https://www.rome2rio.com) | Compare routes by plane, train, bus and car | Planning how to get there | Free | Easy |
+
 ## How to choose
 
 1. Verify prices and visa rules on official sites.

@@ -16,6 +16,7 @@ Marketing content, scheduling posts, ads, email, and customer replies.
 | [Canva](https://www.canva.com) | Design social posts, ads and brand content | Everyday business design | Free plan; paid plans available | Easy |
 | [HubSpot](https://www.hubspot.com) | CRM, marketing, sales and AI content tools | Growing businesses managing customers | Free tools; paid plans available | Medium |
 | [Mailchimp](https://mailchimp.com) | Email marketing with AI writing and design help | Newsletters and customer emails | Free plan; paid plans available | Easy |
+| [Sprout Social](https://sproutsocial.com) | Social scheduling, inbox and analytics | Teams managing many accounts | Paid — check website | Medium |
 
 ## How to choose
 

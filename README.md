@@ -17,117 +17,117 @@ New AI tools appear every day. The hard part is not finding a tool; it is knowin
 
 ## Categories
 
-**107 categories, 793 tool entries.** Find your profession or task below.
+**107 categories, 1000 tool entries.** Find your profession or task below.
 
 | Category | Tools |
 |---|---:|
-| [Accessibility](categories/accessibility.md) | 7 |
-| [Accountants](categories/accountants.md) | 8 |
-| [Acting & Theatre](categories/acting-theatre.md) | 7 |
-| [Advertising & Ads](categories/advertising-ads.md) | 7 |
-| [Animation & 3D](categories/animation-3d.md) | 8 |
-| [Architects](categories/architects.md) | 7 |
-| [Art & Illustration](categories/art-illustration.md) | 7 |
-| [Aviation](categories/aviation.md) | 7 |
-| [Banking](categories/banking.md) | 7 |
-| [Beauty & Makeup](categories/beauty-makeup.md) | 7 |
-| [Biology & Medicine](categories/biology-medicine.md) | 7 |
-| [Book Publishing](categories/book-publishing.md) | 8 |
-| [Business & Social Media](categories/business-social-media.md) | 10 |
-| [Car Mechanics](categories/car-mechanics.md) | 7 |
-| [Chefs & Restaurants](categories/chefs-restaurants.md) | 7 |
-| [Coding for Beginners](categories/coding-beginners.md) | 7 |
-| [Comic & Manga](categories/comic-manga.md) | 7 |
-| [Construction](categories/construction.md) | 7 |
-| [Copywriting](categories/copywriting.md) | 7 |
-| [Cryptocurrency](categories/cryptocurrency.md) | 8 |
-| [Customer Support](categories/customer-support.md) | 7 |
-| [Cybersecurity](categories/cybersecurity.md) | 7 |
-| [Data Analysis](categories/data-analysis.md) | 7 |
-| [Database Management](categories/database-management.md) | 7 |
-| [DevOps & Cloud](categories/devops-cloud.md) | 8 |
-| [DIY & Home Repair](categories/diy-home-repair.md) | 7 |
-| [Doctors & Healthcare](categories/doctors-healthcare.md) | 8 |
-| [Documentation](categories/documentation.md) | 7 |
-| [E-commerce](categories/ecommerce.md) | 7 |
-| [Email & Productivity](categories/email-productivity.md) | 8 |
-| [Energy & Environment](categories/energy-environment.md) | 7 |
-| [Engineers](categories/engineers.md) | 7 |
-| [Event Photography](categories/event-photography.md) | 7 |
-| [Event Planning](categories/event-planning.md) | 7 |
-| [Exam Preparation](categories/exam-preparation.md) | 7 |
-| [Farmers & Agriculture](categories/farmers-agriculture.md) | 7 |
-| [Fashion Design](categories/fashion-design.md) | 8 |
-| [Filmmaking](categories/filmmaking.md) | 7 |
-| [Finance & Investing](categories/finance-investing.md) | 7 |
-| [Fitness & Coaches](categories/fitness-coaches.md) | 7 |
-| [Freelancers & Jobs](categories/freelancers-jobs.md) | 10 |
-| [Game Development](categories/game-development.md) | 8 |
-| [Gardening](categories/gardening.md) | 6 |
-| [Government & Public Service](categories/government-public-service.md) | 7 |
-| [Graphic Design](categories/graphic-design.md) | 10 |
-| [History & Genealogy](categories/history-genealogy.md) | 7 |
-| [Home Organization](categories/home-organization.md) | 7 |
-| [HR & Recruiting](categories/hr-recruiting.md) | 7 |
-| [Insurance](categories/insurance.md) | 7 |
-| [Interior Design](categories/interior-design.md) | 8 |
-| [Islamic Studies](categories/islamic-studies.md) | 8 |
-| [Journalists](categories/journalists.md) | 7 |
-| [Kids Education](categories/kids-education.md) | 7 |
-| [Language Learning](categories/language-learning.md) | 7 |
-| [Lawyers](categories/lawyers.md) | 7 |
-| [Logistics & Shipping](categories/logistics-shipping.md) | 7 |
-| [Logo & Branding](categories/logo-branding.md) | 7 |
-| [Manufacturing](categories/manufacturing.md) | 7 |
-| [Mathematics](categories/mathematics.md) | 8 |
-| [Mental Health & Wellbeing](categories/mental-health.md) | 7 |
-| [Mobile App Development](categories/mobile-app-development.md) | 8 |
-| [Music Production](categories/music-production.md) | 8 |
-| [Musicians](categories/musicians.md) | 7 |
-| [Network Administration](categories/network-administration.md) | 7 |
-| [Nonprofit & NGO](categories/nonprofit-ngo.md) | 7 |
-| [Note-Taking](categories/note-taking.md) | 8 |
-| [Nurses](categories/nurses.md) | 7 |
-| [Nutrition & Diet](categories/nutrition-diet.md) | 6 |
-| [Online Teaching](categories/online-teaching.md) | 7 |
-| [Packaging Design](categories/packaging-design.md) | 7 |
-| [Parenting](categories/parenting.md) | 6 |
-| [Personal Finance](categories/personal-finance.md) | 7 |
-| [Pet Care](categories/pet-care.md) | 6 |
-| [Pharmacists](categories/pharmacists.md) | 7 |
-| [Photographers](categories/photographers.md) | 7 |
-| [Podcasters](categories/podcasters.md) | 7 |
-| [Presentations & Slides](categories/presentation-slides.md) | 8 |
-| [Printing & Publishing](categories/printing-publishing.md) | 8 |
-| [Project Management](categories/project-management.md) | 7 |
-| [Psychology](categories/psychology.md) | 8 |
-| [Public Relations](categories/public-relations.md) | 7 |
-| [Quality Assurance & Testing](categories/quality-assurance-testing.md) | 7 |
-| [Real Estate](categories/real-estate.md) | 7 |
-| [Research & Academic](categories/research-academic.md) | 8 |
-| [Sales](categories/sales.md) | 7 |
-| [Science & Research](categories/science-research.md) | 8 |
-| [Screenwriting](categories/screenwriting.md) | 7 |
-| [SEO Marketing](categories/seo-marketing.md) | 7 |
-| [Small Business](categories/small-business.md) | 8 |
-| [Space & Astronomy](categories/space-astronomy.md) | 7 |
-| [Sports & Coaches](categories/sports-coaches.md) | 7 |
-| [Spreadsheets & Excel](categories/spreadsheets-excel.md) | 7 |
-| [Startups](categories/startups.md) | 7 |
-| [Streamers & Gamers](categories/streamers-gamers.md) | 8 |
-| [Students & Teachers](categories/students-teachers.md) | 10 |
-| [Taxes](categories/taxes.md) | 7 |
-| [Technical Writing](categories/technical-writing.md) | 7 |
-| [Translators](categories/translators.md) | 7 |
-| [Travel Planning](categories/travel-planning.md) | 7 |
-| [Tutoring](categories/tutoring.md) | 7 |
-| [UI/UX Design](categories/ui-ux-design.md) | 8 |
-| [Video Editing](categories/video-editing.md) | 11 |
-| [Voice Acting & Voiceover](categories/voice-acting.md) | 8 |
-| [Web Design & Coding](categories/web-design-coding.md) | 10 |
-| [Wedding Planning](categories/wedding-planning.md) | 7 |
-| [Writing & Content](categories/writing-content.md) | 11 |
-| [YouTubers](categories/youtubers.md) | 8 |
+| [Accessibility](categories/accessibility.md) | 9 |
+| [Accountants](categories/accountants.md) | 10 |
+| [Acting & Theatre](categories/acting-theatre.md) | 9 |
+| [Advertising & Ads](categories/advertising-ads.md) | 9 |
+| [Animation & 3D](categories/animation-3d.md) | 10 |
+| [Architects](categories/architects.md) | 9 |
+| [Art & Illustration](categories/art-illustration.md) | 9 |
+| [Aviation](categories/aviation.md) | 9 |
+| [Banking](categories/banking.md) | 9 |
+| [Beauty & Makeup](categories/beauty-makeup.md) | 9 |
+| [Biology & Medicine](categories/biology-medicine.md) | 9 |
+| [Book Publishing](categories/book-publishing.md) | 10 |
+| [Business & Social Media](categories/business-social-media.md) | 11 |
+| [Car Mechanics](categories/car-mechanics.md) | 9 |
+| [Chefs & Restaurants](categories/chefs-restaurants.md) | 9 |
+| [Coding for Beginners](categories/coding-beginners.md) | 9 |
+| [Comic & Manga](categories/comic-manga.md) | 9 |
+| [Construction](categories/construction.md) | 9 |
+| [Copywriting](categories/copywriting.md) | 9 |
+| [Cryptocurrency](categories/cryptocurrency.md) | 10 |
+| [Customer Support](categories/customer-support.md) | 9 |
+| [Cybersecurity](categories/cybersecurity.md) | 9 |
+| [Data Analysis](categories/data-analysis.md) | 9 |
+| [Database Management](categories/database-management.md) | 9 |
+| [DevOps & Cloud](categories/devops-cloud.md) | 10 |
+| [DIY & Home Repair](categories/diy-home-repair.md) | 9 |
+| [Doctors & Healthcare](categories/doctors-healthcare.md) | 9 |
+| [Documentation](categories/documentation.md) | 9 |
+| [E-commerce](categories/ecommerce.md) | 9 |
+| [Email & Productivity](categories/email-productivity.md) | 10 |
+| [Energy & Environment](categories/energy-environment.md) | 9 |
+| [Engineers](categories/engineers.md) | 9 |
+| [Event Photography](categories/event-photography.md) | 9 |
+| [Event Planning](categories/event-planning.md) | 9 |
+| [Exam Preparation](categories/exam-preparation.md) | 9 |
+| [Farmers & Agriculture](categories/farmers-agriculture.md) | 9 |
+| [Fashion Design](categories/fashion-design.md) | 10 |
+| [Filmmaking](categories/filmmaking.md) | 9 |
+| [Finance & Investing](categories/finance-investing.md) | 9 |
+| [Fitness & Coaches](categories/fitness-coaches.md) | 9 |
+| [Freelancers & Jobs](categories/freelancers-jobs.md) | 12 |
+| [Game Development](categories/game-development.md) | 10 |
+| [Gardening](categories/gardening.md) | 8 |
+| [Government & Public Service](categories/government-public-service.md) | 9 |
+| [Graphic Design](categories/graphic-design.md) | 12 |
+| [History & Genealogy](categories/history-genealogy.md) | 9 |
+| [Home Organization](categories/home-organization.md) | 9 |
+| [HR & Recruiting](categories/hr-recruiting.md) | 9 |
+| [Insurance](categories/insurance.md) | 9 |
+| [Interior Design](categories/interior-design.md) | 10 |
+| [Islamic Studies](categories/islamic-studies.md) | 10 |
+| [Journalists](categories/journalists.md) | 9 |
+| [Kids Education](categories/kids-education.md) | 9 |
+| [Language Learning](categories/language-learning.md) | 9 |
+| [Lawyers](categories/lawyers.md) | 9 |
+| [Logistics & Shipping](categories/logistics-shipping.md) | 9 |
+| [Logo & Branding](categories/logo-branding.md) | 9 |
+| [Manufacturing](categories/manufacturing.md) | 9 |
+| [Mathematics](categories/mathematics.md) | 9 |
+| [Mental Health & Wellbeing](categories/mental-health.md) | 9 |
+| [Mobile App Development](categories/mobile-app-development.md) | 10 |
+| [Music Production](categories/music-production.md) | 10 |
+| [Musicians](categories/musicians.md) | 9 |
+| [Network Administration](categories/network-administration.md) | 9 |
+| [Nonprofit & NGO](categories/nonprofit-ngo.md) | 9 |
+| [Note-Taking](categories/note-taking.md) | 10 |
+| [Nurses](categories/nurses.md) | 9 |
+| [Nutrition & Diet](categories/nutrition-diet.md) | 8 |
+| [Online Teaching](categories/online-teaching.md) | 9 |
+| [Packaging Design](categories/packaging-design.md) | 9 |
+| [Parenting](categories/parenting.md) | 8 |
+| [Personal Finance](categories/personal-finance.md) | 9 |
+| [Pet Care](categories/pet-care.md) | 8 |
+| [Pharmacists](categories/pharmacists.md) | 9 |
+| [Photographers](categories/photographers.md) | 9 |
+| [Podcasters](categories/podcasters.md) | 9 |
+| [Presentations & Slides](categories/presentation-slides.md) | 10 |
+| [Printing & Publishing](categories/printing-publishing.md) | 10 |
+| [Project Management](categories/project-management.md) | 9 |
+| [Psychology](categories/psychology.md) | 9 |
+| [Public Relations](categories/public-relations.md) | 9 |
+| [Quality Assurance & Testing](categories/quality-assurance-testing.md) | 9 |
+| [Real Estate](categories/real-estate.md) | 9 |
+| [Research & Academic](categories/research-academic.md) | 10 |
+| [Sales](categories/sales.md) | 9 |
+| [Science & Research](categories/science-research.md) | 10 |
+| [Screenwriting](categories/screenwriting.md) | 9 |
+| [SEO Marketing](categories/seo-marketing.md) | 9 |
+| [Small Business](categories/small-business.md) | 10 |
+| [Space & Astronomy](categories/space-astronomy.md) | 9 |
+| [Sports & Coaches](categories/sports-coaches.md) | 9 |
+| [Spreadsheets & Excel](categories/spreadsheets-excel.md) | 9 |
+| [Startups](categories/startups.md) | 9 |
+| [Streamers & Gamers](categories/streamers-gamers.md) | 10 |
+| [Students & Teachers](categories/students-teachers.md) | 11 |
+| [Taxes](categories/taxes.md) | 9 |
+| [Technical Writing](categories/technical-writing.md) | 9 |
+| [Translators](categories/translators.md) | 9 |
+| [Travel Planning](categories/travel-planning.md) | 9 |
+| [Tutoring](categories/tutoring.md) | 9 |
+| [UI/UX Design](categories/ui-ux-design.md) | 10 |
+| [Video Editing](categories/video-editing.md) | 12 |
+| [Voice Acting & Voiceover](categories/voice-acting.md) | 10 |
+| [Web Design & Coding](categories/web-design-coding.md) | 12 |
+| [Wedding Planning](categories/wedding-planning.md) | 9 |
+| [Writing & Content](categories/writing-content.md) | 12 |
+| [YouTubers](categories/youtubers.md) | 10 |
 
 ## How to choose a tool
 
@@ -162,7 +162,7 @@ Found a useful AI tool, or a link/price that changed? Contributions are welcome.
 
 ## Roadmap
 
-- [x] 107 categories with 793 tool entries
+- [x] 107 categories with 1000 tool entries
 - [ ] Add Bangla guides for beginners
 - [ ] Add comparison tables (free vs paid) for popular tasks
 - [ ] Add "best free tool for..." quick-pick lists

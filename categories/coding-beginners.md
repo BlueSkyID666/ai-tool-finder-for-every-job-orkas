@@ -13,6 +13,8 @@ Learning to code with friendly editors, courses and AI help.
 | [Visual Studio Code](https://code.visualstudio.com) | Popular free code editor | Writing real projects | Free | Medium |
 | [GitHub Copilot](https://github.com/features/copilot) | AI code suggestions inside your editor | Help while coding | Paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Explain code and errors in simple words | Understanding concepts | Free plan; paid plans available | Easy |
+| [Khan Academy](https://www.khanacademy.org) | Free lessons including intro programming | Absolute beginners and students | Free | Easy |
+| [The Odin Project](https://www.theodinproject.com) | Free full-stack web development curriculum | Self-taught web developers | Free | Medium |
 
 ## How to choose
 

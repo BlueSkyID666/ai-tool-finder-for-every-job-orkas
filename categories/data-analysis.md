@@ -13,6 +13,8 @@ Spreadsheets, dashboards, statistics, and AI data assistants.
 | [Hex](https://hex.tech) | Notebooks and data apps with AI | Data teams | Free plan; paid plans available | Medium |
 | [ChatGPT](https://chatgpt.com) | Analyse files, explain data and write formulas | Ad-hoc analysis help | Free plan; paid plans available | Easy |
 | [DataCamp](https://www.datacamp.com) | Learn data skills with interactive courses | Building data skills | Paid — check website | Easy |
+| [Google Sheets](https://workspace.google.com/products/sheets) | Cloud spreadsheets with charts and formulas | Everyday data work and sharing | Free plan; paid plans available | Easy |
+| [Looker Studio](https://lookerstudio.google.com) | Free dashboards and reports from data sources | Marketing and business reporting | Free | Medium |
 
 ## How to choose
 

@@ -14,6 +14,9 @@ Music generation, practice tools, mixing, mastering, and distribution.
 | [Splice](https://splice.com) | Samples, loops and production tools | Music production | Paid — check website | Medium |
 | [iZotope](https://www.izotope.com) | Audio repair, mixing and mastering plugins | Professional audio work | Paid — check website | Hard |
 
+| [Chordify](https://chordify.net) | Shows chords for songs from audio/video | Learning to play favourite songs | Free plan; paid plans available | Easy |
+| [Ultimate Guitar](https://www.ultimate-guitar.com) | Guitar tabs, chords and lessons | Guitarists learning songs | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

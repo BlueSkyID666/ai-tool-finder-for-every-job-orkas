@@ -14,6 +14,9 @@ Teaching live classes and courses over the internet.
 | [Loom](https://www.loom.com) | Record short lesson videos easily | Explainer and feedback videos | Free plan; paid plans available | Easy |
 | [Canva](https://www.canva.com) | Slides, worksheets and class graphics | Teaching materials | Free plan; paid plans available | Easy |
 
+| [Moodle](https://moodle.org) | Open-source learning management system | Schools and course creators needing control | Free; hosting costs may apply | Medium |
+| [Edpuzzle](https://edpuzzle.com) | Interactive video lessons with questions | Checking student understanding | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

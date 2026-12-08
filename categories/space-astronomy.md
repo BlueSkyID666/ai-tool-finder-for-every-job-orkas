@@ -14,6 +14,9 @@ Explore the night sky, track satellites, and learn about the universe.
 | [Celestia](https://celestiaproject.space) | Real-time 3D space simulation | Flying through the solar system | Free | Medium |
 | [SkySafari](https://skysafariastronomy.com) | Astronomy app to identify stars and objects | Pointing a phone at the sky | Paid — check website | Easy |
 
+| [Star Walk](https://starwalk.space) | Interactive sky map app | Identifying stars and planets | Free plan; paid plans available | Easy |
+| [NASA Image Library](https://images.nasa.gov) | Searchable NASA photo and video archive | Space images for projects | Free | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -14,6 +14,9 @@ Crop health, weather, field data, and farm management tools.
 | [ChatGPT](https://chatgpt.com) | Advice on crops, pests and farm business writing | General farming questions | Free plan; paid plans available | Easy |
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources | Researching techniques and prices | Free plan; paid plans available | Easy |
 
+| [Agworld](https://agworld.com) | Farm management and agronomy records | Planning crops and field work | Paid — check website | Medium |
+| [FarmLogs](https://farmlogs.com) | Field maps, rainfall and crop health tracking | Tracking fields and weather | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

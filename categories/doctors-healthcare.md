@@ -14,6 +14,7 @@ Clinical notes, medical search, documentation, and patient communication support
 | [Medscape](https://www.medscape.com) | Drug references, medical news and education | Quick drug and condition lookup | Free with account | Easy |
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources | Researching a topic quickly | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Draft letters, summaries and patient explanations | Writing and summarising tasks | Free plan; paid plans available | Easy |
+| [UpToDate](https://www.wolterskluwer.com/en/solutions/uptodate) | Evidence-based clinical decision support | Clinicians checking treatment guidance | Paid — check website | Medium |
 
 ## How to choose
 

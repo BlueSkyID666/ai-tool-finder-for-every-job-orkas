@@ -15,6 +15,9 @@ Find papers, summarise studies, citations, and literature reviews.
 | [NotebookLM](https://notebooklm.google.com) | Ask questions across your uploaded papers | Studying sources | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Explain concepts and plan research | Learning topics | Free plan; paid plans available | Easy |
 
+| [scite](https://scite.ai) | Shows how papers support or contrast claims | Checking citation quality | Paid — check website | Medium |
+| [ResearchRabbit](https://www.researchrabbit.ai) | Discover related papers visually | Literature exploration | Free | Easy |
+
 ## How to choose
 
 1. Always open the original paper before citing.

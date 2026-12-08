@@ -14,6 +14,9 @@ Monitor machines, improve quality, plan production, and prevent breakdowns.
 | [Siemens](https://www.siemens.com) | Industrial automation, software and AI solutions | Large factories and automation | Paid — check website | Hard |
 | [Rockwell Automation](https://www.rockwellautomation.com) | Industrial automation and smart manufacturing | Factory control systems | Paid — check website | Hard |
 
+| [Uptake](https://www.uptake.com) | Predictive maintenance and asset intelligence | Reducing machine downtime | Paid — check website | Medium |
+| [MachineMetrics](https://www.machinemetrics.com) | Machine monitoring and production analytics | Factory floor visibility | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

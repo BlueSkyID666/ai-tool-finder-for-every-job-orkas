@@ -14,6 +14,9 @@ One-to-one help, homework support and exam preparation.
 | [Wyzant](https://www.wyzant.com) | Find private tutors online and locally | Booking a human tutor | Paid per lesson | Easy |
 | [ChatGPT](https://chatgpt.com) | Explain topics in simple words | Extra explanations and practice | Free plan; paid plans available | Easy |
 
+| [Preply](https://preply.com) | Find online language tutors | 1-to-1 language lessons | Paid — check website | Easy |
+| [Outschool](https://outschool.com) | Live online classes for kids | Children's group learning | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

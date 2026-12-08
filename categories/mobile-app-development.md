@@ -15,6 +15,9 @@ Build Android and iOS apps with AI help, low-code tools, and coding assistants.
 | [Figma](https://www.figma.com) | Design app screens and prototypes | UI design before coding | Free plan; paid plans available | Medium |
 | [ChatGPT](https://chatgpt.com) | Plan features, write code and fix errors | Learning app development | Free plan; paid plans available | Easy |
 
+| [Bravo Studio](https://www.bravostudio.app) | Turns Figma designs into native mobile apps | Designers building app prototypes | Free plan; paid plans available | Medium |
+| [Draftbit](https://draftbit.com) | Visual React Native app builder | Building real apps without full coding | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with a no-code tool if you cannot code yet.

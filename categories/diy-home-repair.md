@@ -13,6 +13,8 @@ Plan home projects, understand repairs, design rooms, and find local help.
 | [Planner 5D](https://planner5d.com) | Design rooms and floor plans in 2D and 3D | Planning a room before buying furniture | Free plan; paid plans available | Easy |
 | [magicplan](https://www.magicplan.app) | Create floor plans and estimates by scanning rooms | Measuring rooms for renovation | Free plan; paid plans available | Medium |
 | [Angi](https://www.angi.com) | Find and hire local home-service professionals | Jobs that need a professional | Free to search; services paid | Easy |
+| [SketchUp](https://www.sketchup.com) | Easy 3D modelling for projects | Planning furniture and renovations | Free plan; paid plans available | Medium |
+| [Taskrabbit](https://www.taskrabbit.com) | Hire local help for home tasks | Jobs you cannot do yourself | Pay per task — check website | Easy |
 
 ## How to choose
 

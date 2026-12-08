@@ -15,6 +15,9 @@ Room redesign, furniture layout, home staging, and decoration ideas.
 | [Canva](https://www.canva.com) | Mood boards and design presentations | Presenting ideas to clients | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Colour, furniture and budget planning advice | Planning a makeover | Free plan; paid plans available | Easy |
 
+| [Coohom](https://www.coohom.com) | 3D room design and rendering online | Visualizing rooms before decorating | Free plan; paid plans available | Medium |
+| [Foyr](https://foyr.com) | Interior design software with 3D renders | Designers presenting room ideas | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start from a photo of your real room.

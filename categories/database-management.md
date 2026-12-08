@@ -13,6 +13,8 @@ Designing, querying and administering databases.
 | [Supabase](https://supabase.com) | Hosted Postgres with auth and APIs | Fast app backends | Free plan; paid plans available | Easy |
 | [DBeaver](https://dbeaver.io) | Universal database client and SQL editor | Browsing many database types | Free version; paid version available | Medium |
 | [dbdiagram.io](https://dbdiagram.io) | Draw database diagrams from text | Planning table structures | Free plan; paid plans available | Easy |
+| [SQLite](https://www.sqlite.org) | Lightweight file-based SQL database | Apps and small projects | Free | Medium |
+| [Firebase](https://firebase.google.com) | Google's app backend with realtime databases | Mobile and web app developers | Free plan; paid plans available | Medium |
 
 ## How to choose
 

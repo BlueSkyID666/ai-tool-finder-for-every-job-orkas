@@ -14,6 +14,9 @@ Market data, company research, charts, and portfolio analysis. This is not finan
 | [Perplexity](https://www.perplexity.ai) | Search with cited sources, including finance topics | Quick company research | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Explain financial concepts and summarise reports | Learning and summaries | Free plan; paid plans available | Easy |
 
+| [Yahoo Finance](https://finance.yahoo.com) | Stock prices, news and portfolio tracking | Following markets for free | Free plan; paid plans available | Easy |
+| [StockAnalysis](https://stockanalysis.com) | Stock financials, ratios and screening tools | Researching companies before investing | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

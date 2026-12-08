@@ -14,6 +14,9 @@ Analyse games, plan training, manage teams, and improve player performance.
 | [HomeCourt](https://www.homecourt.ai) | AI basketball training with phone camera | Practising shooting at home | Free plan; paid plans available | Easy |
 | [OnForm](https://onform.com) | Slow-motion video analysis for technique | Golf, baseball and movement coaching | Free plan; paid plans available | Easy |
 
+| [Dartfish](https://www.dartfish.com) | Video analysis for sports performance | Technique review | Paid — check website | Medium |
+| [PlayMetrics](https://playmetrics.com) | Club and team management platform | Youth sports clubs | Paid — check website | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

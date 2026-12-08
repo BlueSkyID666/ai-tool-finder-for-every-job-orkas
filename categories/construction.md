@@ -13,6 +13,8 @@ Project management, site documentation, estimating, and safety tools.
 | [Autodesk Construction Cloud](https://construction.autodesk.com) | Construction management and BIM collaboration | Project coordination | Paid — check website | Medium |
 | [ChatGPT](https://chatgpt.com) | Draft reports, emails and checklists | Office and site paperwork | Free plan; paid plans available | Easy |
 | [Microsoft Copilot](https://copilot.microsoft.com) | AI help with documents and spreadsheets | Reports and schedules | Free / paid — check website | Easy |
+| [Autodesk Build](https://construction.autodesk.com/products/autodesk-build) | Field and project management for construction | Site teams tracking issues and documents | Paid — check website | Medium |
+| [STACK](https://www.stackct.com) | Cloud takeoff and estimating | Estimators measuring plans | Free plan; paid plans available | Medium |
 
 ## How to choose
 

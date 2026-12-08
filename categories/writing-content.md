@@ -18,6 +18,8 @@ Posts, articles, scripts, editing, translation, and research.
 | [Writesonic](https://writesonic.com) | Write articles, ads and website copy | SEO articles and ad copy | Free trial; paid plans available | Easy |
 | [Notion AI](https://www.notion.com) | Write, summarize and organize notes inside Notion | Notes, docs and team knowledge | Paid add-on / plans — check website | Easy |
 
+| [Hemingway Editor](https://hemingwayapp.com) | Highlights hard-to-read sentences | Making writing clear and simple | Free online; paid app | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

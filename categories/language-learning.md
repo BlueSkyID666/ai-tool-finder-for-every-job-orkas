@@ -14,6 +14,9 @@ Learn English, Arabic, Spanish and more with AI tutors and practice.
 | [DeepL](https://www.deepl.com) | High-quality translation in many languages | Understanding texts | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Conversation practice and grammar explanations | Speaking/writing practice | Free plan; paid plans available | Easy |
 
+| [Rosetta Stone](https://www.rosettastone.com) | Immersive language lessons with speech recognition | Structured long-term learning | Paid — check website | Easy |
+| [Pimsleur](https://www.pimsleur.com) | Audio-based conversational language courses | Listening and speaking practice | Paid — check website | Easy |
+
 ## How to choose
 
 1. Practise a little every day.

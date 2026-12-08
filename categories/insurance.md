@@ -14,6 +14,9 @@ Compare policies, buy cover online, process claims, and detect fraud.
 | [Shift Technology](https://www.shift-technology.com) | AI fraud detection and claims automation for insurers | Insurance companies | Paid — check website | Hard |
 | [CCC Intelligent Solutions](https://www.cccis.com) | Claims and repair data platform for auto insurance | Auto claims processing | Paid — check website | Hard |
 
+| [Jerry](https://getjerry.com) | Compare car and home insurance quotes | Finding cheaper car insurance | Free | Easy |
+| [Cover Genius](https://covergenius.com) | Embedded insurance for travel, shipping and shopping | Businesses adding protection at checkout | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

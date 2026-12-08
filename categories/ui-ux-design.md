@@ -15,6 +15,9 @@ App and website interfaces, wireframes, prototypes, and user research.
 | [Hotjar](https://www.hotjar.com) | Heatmaps and recordings of how users behave | Understanding real users | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | User personas, UX writing and research questions | Planning and copy | Free plan; paid plans available | Easy |
 
+| [Sketch](https://www.sketch.com) | Interface design tool for Mac | UI design and prototyping | Paid — check website | Medium |
+| [ProtoPie](https://www.protopie.io) | High-fidelity interactive prototyping | Realistic app prototypes | Paid — check website | Medium |
+
 ## How to choose
 
 1. Learn Figma first — it is the industry standard.

@@ -14,6 +14,9 @@ Measure emissions, design solar, save energy, and forecast weather risks.
 | [EnergyHub](https://www.energyhub.com) | Manage distributed energy resources for utilities | Smart thermostats and grid flexibility | Paid — check website | Hard |
 | [Tomorrow.io](https://www.tomorrow.io) | Weather and climate risk intelligence | Planning around severe weather | Paid — check website | Hard |
 
+| [Arcadia](https://www.arcadia.com) | Clean energy and utility data platform | Households and businesses using clean energy | Check website | Easy |
+| [Pachama](https://pachama.com) | Forest carbon project monitoring with satellite data | Companies buying carbon credits | Paid — check website | Medium |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

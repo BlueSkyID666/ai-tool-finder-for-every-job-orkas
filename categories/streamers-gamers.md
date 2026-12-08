@@ -15,6 +15,9 @@ Live streaming, clips, overlays, voice effects, and growing a gaming channel.
 | [Voicemod](https://www.voicemod.net) | Real-time voice changer and sound effects | Fun voice effects live | Free plan; paid plans available | Easy |
 | [ChatGPT](https://chatgpt.com) | Ideas for titles, descriptions, schedules and community posts | Planning channel content | Free plan; paid plans available | Easy |
 
+| [StreamElements](https://streamelements.com) | Overlays, alerts and chat tools | Twitch/YouTube streamers | Free plan; paid plans available | Easy |
+| [Meld Studio](https://meldstudio.co) | Modern streaming software for Mac/Windows | Creators wanting simple scenes | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. If you stream on one platform, start with OBS Studio or Streamlabs.

@@ -15,6 +15,9 @@ Video editing, thumbnails, analytics, and channel growth tools.
 | [Pictory](https://pictory.ai) | Turn text into videos with AI | Faceless videos | Paid — check website | Easy |
 | [Canva](https://www.canva.com) | Design thumbnails and channel art | Thumbnail design | Free plan; paid plans available | Easy |
 
+| [Submagic](https://www.submagic.co) | AI captions and shorts editing | Short-form video creators | Paid — check website | Easy |
+| [Riverside](https://riverside.fm) | Record remote interviews in high quality | Podcasts and interview videos | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.

@@ -15,6 +15,9 @@ Accounting, payments, online stores, payroll, and customer management.
 | [Zoho](https://www.zoho.com) | Suite of business apps: CRM, books, mail and more | Affordable all-in-one tools | Free plans; paid plans available | Medium |
 | [Gusto](https://gusto.com) | Payroll, benefits and HR for small teams | Paying employees correctly | Paid — check website | Easy |
 
+| [FreshBooks](https://www.freshbooks.com) | Invoicing and accounting software | Freelancers and small firms | Paid — check website | Easy |
+| [Mailchimp](https://mailchimp.com) | Email marketing and automation | Customer newsletters | Free plan; paid plans available | Easy |
+
 ## How to choose
 
 1. Start with the free plan of one tool that matches your exact task.
